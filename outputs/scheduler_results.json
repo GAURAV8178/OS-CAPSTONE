@@ -1,0 +1,537 @@
+{
+  "FCFS": {
+    "summary": {
+      "avg_waiting": 13.17,
+      "avg_turnaround": 18.83,
+      "avg_response": 13.17,
+      "cpu_utilization": 100.0,
+      "throughput": 0.1765,
+      "context_switches": 5,
+      "makespan": 34
+    },
+    "per_process": {
+      "P1": {
+        "arrival": 0,
+        "burst": 8,
+        "priority": 3,
+        "completion": 8,
+        "turnaround": 8,
+        "waiting": 0,
+        "response": 0
+      },
+      "P2": {
+        "arrival": 1,
+        "burst": 4,
+        "priority": 1,
+        "completion": 12,
+        "turnaround": 11,
+        "waiting": 7,
+        "response": 7
+      },
+      "P3": {
+        "arrival": 2,
+        "burst": 9,
+        "priority": 4,
+        "completion": 21,
+        "turnaround": 19,
+        "waiting": 10,
+        "response": 10
+      },
+      "P4": {
+        "arrival": 3,
+        "burst": 5,
+        "priority": 2,
+        "completion": 26,
+        "turnaround": 23,
+        "waiting": 18,
+        "response": 18
+      },
+      "P5": {
+        "arrival": 4,
+        "burst": 2,
+        "priority": 5,
+        "completion": 28,
+        "turnaround": 24,
+        "waiting": 22,
+        "response": 22
+      },
+      "P6": {
+        "arrival": 6,
+        "burst": 6,
+        "priority": 2,
+        "completion": 34,
+        "turnaround": 28,
+        "waiting": 22,
+        "response": 22
+      }
+    },
+    "gantt": [
+      [
+        "P1",
+        0,
+        8
+      ],
+      [
+        "P2",
+        8,
+        12
+      ],
+      [
+        "P3",
+        12,
+        21
+      ],
+      [
+        "P4",
+        21,
+        26
+      ],
+      [
+        "P5",
+        26,
+        28
+      ],
+      [
+        "P6",
+        28,
+        34
+      ]
+    ]
+  },
+  "SJF": {
+    "summary": {
+      "avg_waiting": 10.0,
+      "avg_turnaround": 15.67,
+      "avg_response": 10.0,
+      "cpu_utilization": 100.0,
+      "throughput": 0.1765,
+      "context_switches": 5,
+      "makespan": 34
+    },
+    "per_process": {
+      "P1": {
+        "arrival": 0,
+        "burst": 8,
+        "priority": 3,
+        "completion": 8,
+        "turnaround": 8,
+        "waiting": 0,
+        "response": 0
+      },
+      "P2": {
+        "arrival": 1,
+        "burst": 4,
+        "priority": 1,
+        "completion": 14,
+        "turnaround": 13,
+        "waiting": 9,
+        "response": 9
+      },
+      "P3": {
+        "arrival": 2,
+        "burst": 9,
+        "priority": 4,
+        "completion": 34,
+        "turnaround": 32,
+        "waiting": 23,
+        "response": 23
+      },
+      "P4": {
+        "arrival": 3,
+        "burst": 5,
+        "priority": 2,
+        "completion": 19,
+        "turnaround": 16,
+        "waiting": 11,
+        "response": 11
+      },
+      "P5": {
+        "arrival": 4,
+        "burst": 2,
+        "priority": 5,
+        "completion": 10,
+        "turnaround": 6,
+        "waiting": 4,
+        "response": 4
+      },
+      "P6": {
+        "arrival": 6,
+        "burst": 6,
+        "priority": 2,
+        "completion": 25,
+        "turnaround": 19,
+        "waiting": 13,
+        "response": 13
+      }
+    },
+    "gantt": [
+      [
+        "P1",
+        0,
+        8
+      ],
+      [
+        "P5",
+        8,
+        10
+      ],
+      [
+        "P2",
+        10,
+        14
+      ],
+      [
+        "P4",
+        14,
+        19
+      ],
+      [
+        "P6",
+        19,
+        25
+      ],
+      [
+        "P3",
+        25,
+        34
+      ]
+    ]
+  },
+  "SRTF": {
+    "summary": {
+      "avg_waiting": 8.5,
+      "avg_turnaround": 14.17,
+      "avg_response": 5.67,
+      "cpu_utilization": 100.0,
+      "throughput": 0.1765,
+      "context_switches": 6,
+      "makespan": 34
+    },
+    "per_process": {
+      "P1": {
+        "arrival": 0,
+        "burst": 8,
+        "priority": 3,
+        "completion": 25,
+        "turnaround": 25,
+        "waiting": 17,
+        "response": 0
+      },
+      "P2": {
+        "arrival": 1,
+        "burst": 4,
+        "priority": 1,
+        "completion": 5,
+        "turnaround": 4,
+        "waiting": 0,
+        "response": 0
+      },
+      "P3": {
+        "arrival": 2,
+        "burst": 9,
+        "priority": 4,
+        "completion": 34,
+        "turnaround": 32,
+        "waiting": 23,
+        "response": 23
+      },
+      "P4": {
+        "arrival": 3,
+        "burst": 5,
+        "priority": 2,
+        "completion": 12,
+        "turnaround": 9,
+        "waiting": 4,
+        "response": 4
+      },
+      "P5": {
+        "arrival": 4,
+        "burst": 2,
+        "priority": 5,
+        "completion": 7,
+        "turnaround": 3,
+        "waiting": 1,
+        "response": 1
+      },
+      "P6": {
+        "arrival": 6,
+        "burst": 6,
+        "priority": 2,
+        "completion": 18,
+        "turnaround": 12,
+        "waiting": 6,
+        "response": 6
+      }
+    },
+    "gantt": [
+      [
+        "P1",
+        0,
+        1
+      ],
+      [
+        "P2",
+        1,
+        5
+      ],
+      [
+        "P5",
+        5,
+        7
+      ],
+      [
+        "P4",
+        7,
+        12
+      ],
+      [
+        "P6",
+        12,
+        18
+      ],
+      [
+        "P1",
+        18,
+        25
+      ],
+      [
+        "P3",
+        25,
+        34
+      ]
+    ]
+  },
+  "Priority": {
+    "summary": {
+      "avg_waiting": 12.67,
+      "avg_turnaround": 18.33,
+      "avg_response": 12.67,
+      "cpu_utilization": 100.0,
+      "throughput": 0.1765,
+      "context_switches": 5,
+      "makespan": 34
+    },
+    "per_process": {
+      "P1": {
+        "arrival": 0,
+        "burst": 8,
+        "priority": 3,
+        "completion": 8,
+        "turnaround": 8,
+        "waiting": 0,
+        "response": 0
+      },
+      "P2": {
+        "arrival": 1,
+        "burst": 4,
+        "priority": 1,
+        "completion": 12,
+        "turnaround": 11,
+        "waiting": 7,
+        "response": 7
+      },
+      "P3": {
+        "arrival": 2,
+        "burst": 9,
+        "priority": 4,
+        "completion": 32,
+        "turnaround": 30,
+        "waiting": 21,
+        "response": 21
+      },
+      "P4": {
+        "arrival": 3,
+        "burst": 5,
+        "priority": 2,
+        "completion": 17,
+        "turnaround": 14,
+        "waiting": 9,
+        "response": 9
+      },
+      "P5": {
+        "arrival": 4,
+        "burst": 2,
+        "priority": 5,
+        "completion": 34,
+        "turnaround": 30,
+        "waiting": 28,
+        "response": 28
+      },
+      "P6": {
+        "arrival": 6,
+        "burst": 6,
+        "priority": 2,
+        "completion": 23,
+        "turnaround": 17,
+        "waiting": 11,
+        "response": 11
+      }
+    },
+    "gantt": [
+      [
+        "P1",
+        0,
+        8
+      ],
+      [
+        "P2",
+        8,
+        12
+      ],
+      [
+        "P4",
+        12,
+        17
+      ],
+      [
+        "P6",
+        17,
+        23
+      ],
+      [
+        "P3",
+        23,
+        32
+      ],
+      [
+        "P5",
+        32,
+        34
+      ]
+    ]
+  },
+  "RR(q=3)": {
+    "summary": {
+      "avg_waiting": 17.83,
+      "avg_turnaround": 23.5,
+      "avg_response": 5.67,
+      "cpu_utilization": 100.0,
+      "throughput": 0.1765,
+      "context_switches": 12,
+      "makespan": 34
+    },
+    "per_process": {
+      "P1": {
+        "arrival": 0,
+        "burst": 8,
+        "priority": 3,
+        "completion": 28,
+        "turnaround": 28,
+        "waiting": 20,
+        "response": 0
+      },
+      "P2": {
+        "arrival": 1,
+        "burst": 4,
+        "priority": 1,
+        "completion": 21,
+        "turnaround": 20,
+        "waiting": 16,
+        "response": 2
+      },
+      "P3": {
+        "arrival": 2,
+        "burst": 9,
+        "priority": 4,
+        "completion": 34,
+        "turnaround": 32,
+        "waiting": 23,
+        "response": 4
+      },
+      "P4": {
+        "arrival": 3,
+        "burst": 5,
+        "priority": 2,
+        "completion": 26,
+        "turnaround": 23,
+        "waiting": 18,
+        "response": 6
+      },
+      "P5": {
+        "arrival": 4,
+        "burst": 2,
+        "priority": 5,
+        "completion": 17,
+        "turnaround": 13,
+        "waiting": 11,
+        "response": 11
+      },
+      "P6": {
+        "arrival": 6,
+        "burst": 6,
+        "priority": 2,
+        "completion": 31,
+        "turnaround": 25,
+        "waiting": 19,
+        "response": 11
+      }
+    },
+    "gantt": [
+      [
+        "P1",
+        0,
+        3
+      ],
+      [
+        "P2",
+        3,
+        6
+      ],
+      [
+        "P3",
+        6,
+        9
+      ],
+      [
+        "P4",
+        9,
+        12
+      ],
+      [
+        "P1",
+        12,
+        15
+      ],
+      [
+        "P5",
+        15,
+        17
+      ],
+      [
+        "P6",
+        17,
+        20
+      ],
+      [
+        "P2",
+        20,
+        21
+      ],
+      [
+        "P3",
+        21,
+        24
+      ],
+      [
+        "P4",
+        24,
+        26
+      ],
+      [
+        "P1",
+        26,
+        28
+      ],
+      [
+        "P6",
+        28,
+        31
+      ],
+      [
+        "P3",
+        31,
+        34
+      ]
+    ]
+  }
+}

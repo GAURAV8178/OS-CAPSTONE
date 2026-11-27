@@ -1,0 +1,44 @@
+
+========================================================================
+  MODULE 4 - DISK (STORAGE) SCHEDULING
+========================================================================
+Head=53  Disk cylinders=0..199  Direction=up  Queue=[98, 183, 37, 122, 14, 124, 65, 67]
+
+FCFS: order = [98, 183, 37, 122, 14, 124, 65, 67]
+   path  = 53 -> 98 -> 183 -> 37 -> 122 -> 14 -> 124 -> 65 -> 67
+   total = 640 cylinders (avg seek 80.0)
+
+SSTF: order = [65, 67, 37, 14, 98, 122, 124, 183]
+   path  = 53 -> 65 -> 67 -> 37 -> 14 -> 98 -> 122 -> 124 -> 183
+   total = 236 cylinders (avg seek 29.5)
+
+SCAN: order = [65, 67, 98, 122, 124, 183, 37, 14]
+   path  = 53 -> 65 -> 67 -> 98 -> 122 -> 124 -> 183 -> 199 -> 37 -> 14
+   total = 331 cylinders (avg seek 41.38)
+
+C-SCAN: order = [65, 67, 98, 122, 124, 183, 14, 37]
+   path  = 53 -> 65 -> 67 -> 98 -> 122 -> 124 -> 183 -> 199 -> 0 -> 14 -> 37
+   total = 382 cylinders (avg seek 47.75)
+
+LOOK: order = [65, 67, 98, 122, 124, 183, 37, 14]
+   path  = 53 -> 65 -> 67 -> 98 -> 122 -> 124 -> 183 -> 37 -> 14
+   total = 299 cylinders (avg seek 37.38)
+
+C-LOOK: order = [65, 67, 98, 122, 124, 183, 14, 37]
+   path  = 53 -> 65 -> 67 -> 98 -> 122 -> 124 -> 183 -> 14 -> 37
+   total = 322 cylinders (avg seek 40.25)
+
+DISK SCHEDULING COMPARISON
++-----------+----------------+----------+
+| Algorithm | Total movement | Avg seek |
++-----------+----------------+----------+
+| FCFS      | 640            | 80.0     |
+| SSTF      | 236            | 29.5     |
+| SCAN      | 331            | 41.38    |
+| C-SCAN    | 382            | 47.75    |
+| LOOK      | 299            | 37.38    |
+| C-LOOK    | 322            | 40.25    |
++-----------+----------------+----------+
+
+Observation: SSTF is best (236); FCFS is worst (640) - a 63.1% reduction. SSTF/LOOK minimise movement; SCAN-family algorithms give fairer (starvation-free) service.
+[chart saved] outputs\charts\disk_scheduling.png

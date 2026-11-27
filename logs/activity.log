@@ -1,0 +1,23 @@
+2026-11-25 13:23:37,138 | INFO    | main | Application started (interactive)
+2026-11-25 13:24:14,266 | WARNING | main | Invalid menu input '2': File not found: 2
+2026-11-25 13:24:57,967 | INFO    | bash_bridge | bash script sysinfo.sh executed OK
+2026-11-25 13:24:57,968 | INFO    | main | System info collected via bash
+2026-11-25 13:24:57,971 | INFO    | main | Scheduler run: 6 processes, quantum=3
+2026-11-25 13:24:58,967 | INFO    | main | Memory run: 28 refs, frames=[2, 3, 4, 5, 6]
+2026-11-25 13:24:59,245 | INFO    | main | Deadlock run: 5 processes
+2026-11-25 13:24:59,353 | INFO    | main | Storage run: head=53 size=200 n=8 dir=up
+2026-11-25 13:24:59,593 | INFO    | main | Full analysis completed
+2026-11-26 14:13:23,432 | INFO    | bash_bridge | bash script sysinfo.sh executed OK
+2026-11-26 14:13:23,440 | INFO    | main | System info collected via bash
+2026-11-26 14:13:23,458 | INFO    | main | Scheduler run: 6 processes, quantum=3
+2026-11-26 14:13:24,532 | INFO    | main | Memory run: 28 refs, frames=[2, 3, 4, 5, 6]
+2026-11-26 14:13:24,840 | INFO    | main | Deadlock run: 5 processes
+2026-11-26 14:13:24,996 | INFO    | main | Storage run: head=53 size=200 n=8 dir=up
+2026-11-26 14:13:25,220 | INFO    | main | Full analysis completed
+2026-11-26 22:29:32,482 | INFO    | bash_bridge | bash script sysinfo.sh executed OK
+2026-11-26 22:29:32,490 | INFO    | main | System info collected via bash
+2026-11-26 22:29:32,499 | INFO    | main | Scheduler run: 6 processes, quantum=3
+2026-11-26 22:29:34,384 | INFO    | main | Memory run: 28 refs, frames=[2, 3, 4, 5, 6]
+2026-11-26 22:29:35,110 | INFO    | main | Deadlock run: 5 processes
+2026-11-26 22:29:35,408 | INFO    | main | Storage run: head=53 size=200 n=8 dir=up
+2026-11-26 22:29:35,881 | INFO    | main | Full analysis completed

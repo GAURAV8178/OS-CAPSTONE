@@ -1,0 +1,101 @@
+[
+  {
+    "strategy": "First-Fit",
+    "placements": [
+      {
+        "process": "P1",
+        "size": 212,
+        "partition": 2,
+        "waste": 288
+      },
+      {
+        "process": "P2",
+        "size": 417,
+        "partition": 5,
+        "waste": 183
+      },
+      {
+        "process": "P3",
+        "size": 112,
+        "partition": 3,
+        "waste": 88
+      },
+      {
+        "process": "P4",
+        "size": 426,
+        "partition": null,
+        "waste": 0
+      }
+    ],
+    "internal_fragmentation": 559,
+    "unused_partition_space": 400,
+    "unallocated_processes": 1,
+    "utilization": 43.59
+  },
+  {
+    "strategy": "Best-Fit",
+    "placements": [
+      {
+        "process": "P1",
+        "size": 212,
+        "partition": 4,
+        "waste": 88
+      },
+      {
+        "process": "P2",
+        "size": 417,
+        "partition": 2,
+        "waste": 83
+      },
+      {
+        "process": "P3",
+        "size": 112,
+        "partition": 3,
+        "waste": 88
+      },
+      {
+        "process": "P4",
+        "size": 426,
+        "partition": 5,
+        "waste": 174
+      }
+    ],
+    "internal_fragmentation": 433,
+    "unused_partition_space": 100,
+    "unallocated_processes": 0,
+    "utilization": 68.65
+  },
+  {
+    "strategy": "Worst-Fit",
+    "placements": [
+      {
+        "process": "P1",
+        "size": 212,
+        "partition": 5,
+        "waste": 388
+      },
+      {
+        "process": "P2",
+        "size": 417,
+        "partition": 2,
+        "waste": 83
+      },
+      {
+        "process": "P3",
+        "size": 112,
+        "partition": 4,
+        "waste": 188
+      },
+      {
+        "process": "P4",
+        "size": 426,
+        "partition": null,
+        "waste": 0
+      }
+    ],
+    "internal_fragmentation": 659,
+    "unused_partition_space": 300,
+    "unallocated_processes": 1,
+    "utilization": 43.59
+  }
+]

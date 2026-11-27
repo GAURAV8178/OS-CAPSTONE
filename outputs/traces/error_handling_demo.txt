@@ -1,0 +1,7 @@
+$ python main.py scheduler --file missing.csv
+ERROR: File not found: missing.csv
+exit code: 2
+
+$ python main.py scheduler --file bad.csv
+ERROR: line 2 burst must be an integer, got 'zero'
+exit code: 2

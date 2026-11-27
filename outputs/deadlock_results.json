@@ -1,0 +1,27 @@
+{
+  "safe": true,
+  "sequence": [
+    "P1",
+    "P3",
+    "P4",
+    "P0",
+    "P2"
+  ],
+  "request": {
+    "granted": true,
+    "reason": "State remains safe - request granted",
+    "sequence": [
+      "P1",
+      "P3",
+      "P4",
+      "P0",
+      "P2"
+    ]
+  },
+  "detected": [
+    "P1",
+    "P2",
+    "P3",
+    "P4"
+  ]
+}

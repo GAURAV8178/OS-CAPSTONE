@@ -1,0 +1,29 @@
+
+========================================================================
+  MODULE 3 - DEADLOCK AVOIDANCE & DETECTION
+========================================================================
+Banker's state (Available = [3, 3, 2])
++---------+----------+----------+----------+--------+--------+--------+---------+---------+---------+
+| Process | Alloc R0 | Alloc R1 | Alloc R2 | Max R0 | Max R1 | Max R2 | Need R0 | Need R1 | Need R2 |
++---------+----------+----------+----------+--------+--------+--------+---------+---------+---------+
+| P0      | 0        | 1        | 0        | 7      | 5      | 3      | 7       | 4       | 3       |
+| P1      | 2        | 0        | 0        | 3      | 2      | 2      | 1       | 2       | 2       |
+| P2      | 3        | 0        | 2        | 9      | 0      | 2      | 6       | 0       | 0       |
+| P3      | 2        | 1        | 1        | 2      | 2      | 2      | 0       | 1       | 1       |
+| P4      | 0        | 0        | 2        | 4      | 3      | 3      | 4       | 3       | 1       |
++---------+----------+----------+----------+--------+--------+--------+---------+---------+---------+
+
+Safety algorithm trace:
+  P1: need [1, 2, 2] <= work [3, 3, 2]  -> finishes, releases resources
+  P3: need [0, 1, 1] <= work [5, 3, 2]  -> finishes, releases resources
+  P4: need [4, 3, 1] <= work [7, 4, 3]  -> finishes, releases resources
+  P0: need [7, 4, 3] <= work [7, 4, 5]  -> finishes, releases resources
+  P2: need [6, 0, 0] <= work [7, 5, 5]  -> finishes, releases resources
+RESULT: system is SAFE  | safe sequence: P1 -> P3 -> P4 -> P0 -> P2
+
+Resource request: P1 asks [1, 0, 2]
+  -> GRANTED: State remains safe - request granted  (sequence P1 -> P3 -> P4 -> P0 -> P2)
+
+Deadlock DETECTION (separate scenario with pending requests):
+  -> DEADLOCK among: P1, P2, P3, P4
+[chart saved] outputs\charts\deadlock_allocation.png

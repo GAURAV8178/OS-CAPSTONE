@@ -1,0 +1,6 @@
+algorithm,avg_waiting,avg_turnaround,avg_response,cpu_utilization,throughput,context_switches
+FCFS,13.17,18.83,13.17,100.0,0.1765,5
+SJF,10.0,15.67,10.0,100.0,0.1765,5
+SRTF,8.5,14.17,5.67,100.0,0.1765,6
+Priority,12.67,18.33,12.67,100.0,0.1765,5
+RR(q=3),17.83,23.5,5.67,100.0,0.1765,12

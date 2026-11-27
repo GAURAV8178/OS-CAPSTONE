@@ -1,0 +1,48 @@
+test_bad_json_clean_error (test_integration.TestIntegration.test_bad_json_clean_error) ... ok
+test_bash_bridge (test_integration.TestIntegration.test_bash_bridge) ... ok
+test_each_module_cli (test_integration.TestIntegration.test_each_module_cli) ... ok
+test_logging_written (test_integration.TestIntegration.test_logging_written) ... ok
+test_missing_file_clean_error (test_integration.TestIntegration.test_missing_file_clean_error) ... ok
+test_detection (test_memory_deadlock_storage.TestDeadlock.test_detection) ... ok
+test_invalid_states (test_memory_deadlock_storage.TestDeadlock.test_invalid_states) ... ok
+test_request_exceeds_available (test_memory_deadlock_storage.TestDeadlock.test_request_exceeds_available) ... ok
+test_request_exceeds_need (test_memory_deadlock_storage.TestDeadlock.test_request_exceeds_need) ... ok
+test_request_granted (test_memory_deadlock_storage.TestDeadlock.test_request_granted) ... ok
+test_request_unsafe_denied (test_memory_deadlock_storage.TestDeadlock.test_request_unsafe_denied) ... ok
+test_safe_sequence (test_memory_deadlock_storage.TestDeadlock.test_safe_sequence) ... ok
+test_unsafe_state (test_memory_deadlock_storage.TestDeadlock.test_unsafe_state) ... ok
+test_allocation_bad_strategy (test_memory_deadlock_storage.TestMemory.test_allocation_bad_strategy) ... ok
+test_allocation_strategies (test_memory_deadlock_storage.TestMemory.test_allocation_strategies) ... ok
+test_belady_anomaly (test_memory_deadlock_storage.TestMemory.test_belady_anomaly) ... ok
+test_empty_refs_invalid (test_memory_deadlock_storage.TestMemory.test_empty_refs_invalid) ... ok
+test_frames_exceed_pages (test_memory_deadlock_storage.TestMemory.test_frames_exceed_pages) ... ok
+test_one_frame_boundary (test_memory_deadlock_storage.TestMemory.test_one_frame_boundary) ... ok
+test_optimal_is_lower_bound (test_memory_deadlock_storage.TestMemory.test_optimal_is_lower_bound) ... ok
+test_request_too_big (test_memory_deadlock_storage.TestMemory.test_request_too_big) ... ok
+test_textbook_fault_counts (test_memory_deadlock_storage.TestMemory.test_textbook_fault_counts) ... ok
+test_all_requests_served (test_memory_deadlock_storage.TestStorage.test_all_requests_served) ... ok
+test_direction_down (test_memory_deadlock_storage.TestStorage.test_direction_down) ... ok
+test_invalid_inputs (test_memory_deadlock_storage.TestStorage.test_invalid_inputs) ... ok
+test_single_request_boundary (test_memory_deadlock_storage.TestStorage.test_single_request_boundary) ... ok
+test_textbook_totals (test_memory_deadlock_storage.TestStorage.test_textbook_totals) ... ok
+test_all_processes_complete (test_scheduler.TestScheduler.test_all_processes_complete) ... ok
+test_fcfs_known_values (test_scheduler.TestScheduler.test_fcfs_known_values) ... ok
+test_idle_gap_handled (test_scheduler.TestScheduler.test_idle_gap_handled) ... ok
+test_invalid_quantum (test_scheduler.TestScheduler.test_invalid_quantum) ... ok
+test_priority_order (test_scheduler.TestScheduler.test_priority_order) ... ok
+test_quantum_larger_than_burst (test_scheduler.TestScheduler.test_quantum_larger_than_burst) ... ok
+test_round_robin_known_values (test_scheduler.TestScheduler.test_round_robin_known_values) ... ok
+test_single_process_boundary (test_scheduler.TestScheduler.test_single_process_boundary) ... ok
+test_sjf_known_values (test_scheduler.TestScheduler.test_sjf_known_values) ... ok
+test_srtf_not_worse_than_sjf (test_scheduler.TestScheduler.test_srtf_not_worse_than_sjf) ... ok
+test_work_conservation (test_scheduler.TestScheduler.test_work_conservation) ... ok
+test_bad_csv (test_scheduler.TestValidation.test_bad_csv) ... ok
+test_duplicate_pid (test_scheduler.TestValidation.test_duplicate_pid) ... ok
+test_empty (test_scheduler.TestValidation.test_empty) ... ok
+test_missing_file (test_scheduler.TestValidation.test_missing_file) ... ok
+test_to_int_rejects_text_and_negative (test_scheduler.TestValidation.test_to_int_rejects_text_and_negative) ... ok
+
+----------------------------------------------------------------------
+Ran 43 tests in 3.521s
+
+OK

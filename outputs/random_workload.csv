@@ -1,0 +1,5 @@
+pid,arrival,burst,priority
+P1,4,2,5
+P2,2,4,5
+P3,8,6,5
+P4,9,7,1

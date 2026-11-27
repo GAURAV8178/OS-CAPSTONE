@@ -1,0 +1,8 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {"name": "OS Simulator - Menu", "type": "debugpy", "request": "launch", "program": "${workspaceFolder}/main.py", "console": "integratedTerminal"},
+    {"name": "OS Simulator - Full Analysis", "type": "debugpy", "request": "launch", "program": "${workspaceFolder}/main.py", "args": ["all"], "console": "integratedTerminal"},
+    {"name": "Run Unit Tests", "type": "debugpy", "request": "launch", "module": "unittest", "args": ["discover", "-s", "tests", "-v"], "console": "integratedTerminal"}
+  ]
+}
