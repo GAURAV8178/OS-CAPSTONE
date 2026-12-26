@@ -68,7 +68,7 @@ docs/REPORT.md          concise technical report
 Every input is validated (type, range, shape, duplicates, empty/missing/corrupt files); errors print a clear
 `ERROR:` line with exit code 2 and no traceback. All actions and errors are logged to `logs/activity.log`
 (rotating). Edge cases handled: idle CPU gaps, single process, quantum > burst, 1 frame, frames > pages,
-duplicate disk requests, head at boundary, unsafe/invalid Banker's states.
+
 
 ## 7. Design notes / conventions
 * Scheduling uses integer time units; SRTF is simulated per tick; ties break by arrival then PID.
