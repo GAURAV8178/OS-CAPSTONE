@@ -74,4 +74,4 @@ Every input is validated (type, range, shape, duplicates, empty/missing/corrupt 
 * Scheduling uses integer time units; SRTF is simulated per tick; ties break by arrival then PID.
 * C-SCAN / C-LOOK count the return jump as head movement; SCAN/C-SCAN go to the physical disk end, LOOK/C-LOOK only to the last request.
 * Fixed-partition allocation: one process per partition; internal fragmentation = partition - process size.
-* Results verified against textbook values (e.g. FIFO/LRU/OPT = 15/12/9 faults; disk totals 640/236/331/382/299/322).
+* Results verified against textbook (e.g. FIFO/LRU/OPT = 15/12/9 faults; disk totals 640/236/331/382/299/322).
