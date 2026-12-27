@@ -17,7 +17,7 @@ a single menu-driven entry point, automatic comparison tables, charts, logs and 
 * Bash is optional. On Windows install Git for Windows (Git Bash) or use WSL. If Bash is missing the
   Python fallback is used automatically - nothing breaks.
 
-## 2. Run in VS Code (quick star
+## 2. Run in VS Code (quick sta
 1. `File > Open Folder...` and choose this `os_capstone` 
 2. Open the terminal (`Ctrl + ~`) and run:
    ```
