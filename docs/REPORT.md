@@ -13,7 +13,7 @@ Core data structures: `Process` / `ScheduleResult` dataclasses, gantt list of `(
 matrices as lists of lists (Banker's), sorted split lists (disk SCAN family).
 
 ## 3. Implementation (Phase 2)
-Four modules, 20 algorithms, one menu. Bash integration: `sysinfo.sh` (live CPU/memory/disk/process data),
+Four modules, 20 algoithms, one menu. Bash integration: `sysinfo.sh` (live CPU/memory/disk/process data),
 `gen_workload.sh` (random workloads with a seed), `run_all.sh` / `run_tests.sh` (orchestration).
 
 ## 4. Results and Analysis (Phase 3)
