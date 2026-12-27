@@ -46,7 +46,7 @@ SSTF cuts movement by 63% versus FCFS but can starve distant requests; LOOK/C-LO
 the circular variants give more uniform waiting time.
 
 ## 5. Testing and Reliability (Phase 4)
-43 automated tests (`outputs/traces/test_results.txt`, all passing): textbook known-answer tests, invalid input (non-numeric,
+43 automaed tests (`outputs/traces/test_results.txt`, all passing): textbook known-answer tests, invalid input (non-numeric,
 negative, duplicate IDs, mismatched matrices, bad JSON/CSV, missing files, out-of-range disk requests), boundary cases (idle gap,
 single process, 1 frame, frames > pages, quantum > burst), and end-to-end CLI tests confirming clean errors (exit code 2, no traceback).
 All activity is logged to `logs/activity.log`.
