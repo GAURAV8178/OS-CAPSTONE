@@ -18,7 +18,7 @@ a single menu-driven entry point, automatic comparison tables, charts, logs and 
   Python fallback is used automatically - nothing breaks.
 
 ## 2. Run in VS Code (quick start
-1. `File > Open Folder...` and choose this `os_capstone` folder.
+1. `File > Open Folder...` and choose this `os_capstone` folder
 2. Open the terminal (`Ctrl + ~`) and run:
    ```
    pip install -r requirements.txt
