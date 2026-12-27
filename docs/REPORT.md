@@ -52,7 +52,7 @@ single process, 1 frame, frames > pages, quantum > burst), and end-to-end CLI te
 All activity is logged to `logs/activity.log`.
 
 ## 6. Limitations and Future Work
-Time is discrete; no I/O bursts or multi-level feedback queues; partitions are fixed; the memory simulator does not model TLBs.
+Time is discrete no I/O bursts or multi-level feedback queues; partitions are fixed; the memory simulator does not model TLBs.
 Possible extensions: MLFQ, paging with address translation, file-system allocation (contiguous/linked/indexed), a GUI dashboard.
 
 ## 7. Conclusion
